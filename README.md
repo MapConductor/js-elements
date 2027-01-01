@@ -9,6 +9,7 @@ Framework-free: a site integration writes the elements into its pages and loads 
 | `@mapconductor/js-elements` | The overlay elements, and what a page script uses (`getMarkerState`, `getMapView`, …). Importing it defines them. |
 | `/codec` | The `params` codec and the values a page builds (`ColorDefaultIcon`, …). Safe on the server. |
 | `/constants` | `DSL_SCRIPT_TYPE`. Safe on the server. |
+| `/dsl` | `withClient`: the DSL definitions with an integration's own client entry. Imports nothing at run time. |
 | `/interpreter` | The interpreter of blocks with vars or events (`startMapScripts`, `getMapScript`, `whenMapScript`). |
 | `/maplibre` (`/design`, `/dsl`) | `<mc-maplibre-map-view>` / `-2d`, the `MapLibreDesign` codec, the DSL's map views. |
 | `/geojson`, `/kml`, `/heatmap`, `/marker-clustering`, `/pmtiles`, `/geopackage`, `/vectortile` (each with `/dsl`) | The extension elements and their DSL definitions. |
