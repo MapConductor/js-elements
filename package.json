@@ -1,0 +1,86 @@
+{
+  "name": "@mapconductor/js-elements",
+  "version": "0.1.0",
+  "description": "MapConductor's Custom Elements (<mc-*>): the map, its overlays, the ```mapconductor interpreter, and the provider and extension elements. Shared by the site integrations (astro-sdk, hugo-sdk).",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./codec": "./src/codec-entry.ts",
+    "./constants": "./src/constants.ts",
+    "./interpreter": "./src/interpreter.ts",
+    "./maplibre": "./src/maplibre/index.ts",
+    "./maplibre/design": "./src/maplibre/design.ts",
+    "./maplibre/dsl": "./src/maplibre/dsl.ts",
+    "./geojson": "./src/geojson/index.ts",
+    "./geojson/dsl": "./src/geojson/dsl.ts",
+    "./kml": "./src/kml/index.ts",
+    "./kml/dsl": "./src/kml/dsl.ts",
+    "./heatmap": "./src/heatmap/index.ts",
+    "./heatmap/dsl": "./src/heatmap/dsl.ts",
+    "./marker-clustering": "./src/marker-clustering/index.ts",
+    "./marker-clustering/dsl": "./src/marker-clustering/dsl.ts",
+    "./pmtiles": "./src/pmtiles/index.ts",
+    "./pmtiles/dsl": "./src/pmtiles/dsl.ts",
+    "./geopackage": "./src/geopackage/index.ts",
+    "./geopackage/dsl": "./src/geopackage/dsl.ts",
+    "./vectortile": "./src/vectortile/index.ts",
+    "./vectortile/dsl": "./src/vectortile/dsl.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": true,
+  "keywords": [
+    "maps",
+    "custom-elements",
+    "web-components"
+  ],
+  "author": "MapConductor",
+  "license": "Apache-2.0",
+  "peerDependencies": {
+    "@mapconductor/js-sdk-core": "^0.5.0",
+    "@mapconductor/js-map-dsl": "^0.1.0",
+    "@mapconductor/js-for-maplibre": "^0.6.0",
+    "maplibre-gl": "^6.23.1",
+    "@mapconductor/js-geojson": "*",
+    "@mapconductor/js-kml": "*",
+    "@mapconductor/js-heatmap": "*",
+    "@mapconductor/js-marker-clustering": "*",
+    "@mapconductor/js-pmtiles": "*",
+    "@mapconductor/js-geopackage": "*",
+    "@mapconductor/js-vectortile": "*",
+    "@mapconductor/js-vectorstyle": "*"
+  },
+  "peerDependenciesMeta": {
+    "@mapconductor/js-for-maplibre": {
+      "optional": true
+    },
+    "maplibre-gl": {
+      "optional": true
+    },
+    "@mapconductor/js-geojson": {
+      "optional": true
+    },
+    "@mapconductor/js-kml": {
+      "optional": true
+    },
+    "@mapconductor/js-heatmap": {
+      "optional": true
+    },
+    "@mapconductor/js-marker-clustering": {
+      "optional": true
+    },
+    "@mapconductor/js-pmtiles": {
+      "optional": true
+    },
+    "@mapconductor/js-geopackage": {
+      "optional": true
+    },
+    "@mapconductor/js-vectortile": {
+      "optional": true
+    },
+    "@mapconductor/js-vectorstyle": {
+      "optional": true
+    }
+  }
+}
