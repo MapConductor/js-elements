@@ -25,7 +25,46 @@
     "./geopackage": "./src/geopackage/index.ts",
     "./geopackage/dsl": "./src/geopackage/dsl.ts",
     "./vectortile": "./src/vectortile/index.ts",
-    "./vectortile/dsl": "./src/vectortile/dsl.ts"
+    "./vectortile/dsl": "./src/vectortile/dsl.ts",
+    "./arcgis": "./src/arcgis/index.ts",
+    "./arcgis/design": "./src/arcgis/design.ts",
+    "./arcgis/dsl": "./src/arcgis/dsl.ts",
+    "./azuremaps": "./src/azuremaps/index.ts",
+    "./azuremaps/design": "./src/azuremaps/design.ts",
+    "./azuremaps/dsl": "./src/azuremaps/dsl.ts",
+    "./cesium": "./src/cesium/index.ts",
+    "./cesium/design": "./src/cesium/design.ts",
+    "./cesium/dsl": "./src/cesium/dsl.ts",
+    "./deckgl": "./src/deckgl/index.ts",
+    "./deckgl/design": "./src/deckgl/design.ts",
+    "./deckgl/dsl": "./src/deckgl/dsl.ts",
+    "./googlemaps": "./src/googlemaps/index.ts",
+    "./googlemaps/design": "./src/googlemaps/design.ts",
+    "./googlemaps/dsl": "./src/googlemaps/dsl.ts",
+    "./here": "./src/here/index.ts",
+    "./here/design": "./src/here/design.ts",
+    "./here/dsl": "./src/here/dsl.ts",
+    "./leaflet": "./src/leaflet/index.ts",
+    "./leaflet/design": "./src/leaflet/design.ts",
+    "./leaflet/dsl": "./src/leaflet/dsl.ts",
+    "./longdo": "./src/longdo/index.ts",
+    "./longdo/design": "./src/longdo/design.ts",
+    "./longdo/dsl": "./src/longdo/dsl.ts",
+    "./mapbox": "./src/mapbox/index.ts",
+    "./mapbox/design": "./src/mapbox/design.ts",
+    "./mapbox/dsl": "./src/mapbox/dsl.ts",
+    "./mapkit": "./src/mapkit/index.ts",
+    "./mapkit/design": "./src/mapkit/design.ts",
+    "./mapkit/dsl": "./src/mapkit/dsl.ts",
+    "./maptiler": "./src/maptiler/index.ts",
+    "./maptiler/design": "./src/maptiler/design.ts",
+    "./maptiler/dsl": "./src/maptiler/dsl.ts",
+    "./openlayers": "./src/openlayers/index.ts",
+    "./openlayers/design": "./src/openlayers/design.ts",
+    "./openlayers/dsl": "./src/openlayers/dsl.ts",
+    "./tomtom": "./src/tomtom/index.ts",
+    "./tomtom/design": "./src/tomtom/design.ts",
+    "./tomtom/dsl": "./src/tomtom/dsl.ts"
   },
   "files": [
     "src"
@@ -50,7 +89,29 @@
     "@mapconductor/js-pmtiles": "*",
     "@mapconductor/js-geopackage": "*",
     "@mapconductor/js-vectortile": "*",
-    "@mapconductor/js-vectorstyle": "*"
+    "@mapconductor/js-vectorstyle": "*",
+    "@arcgis/core": "^5.2.13",
+    "@mapconductor/js-for-arcgis": "^0.6.0",
+    "@mapconductor/js-for-azuremaps": "^0.6.0",
+    "azure-maps-control": "^3.7.4",
+    "@mapconductor/js-for-cesium": "^0.6.0",
+    "cesium": "^1.146.0",
+    "@mapconductor/js-for-deckgl": "^0.6.0",
+    "@deck.gl/core": "^9.4.1",
+    "@mapconductor/js-for-googlemaps": "^0.6.0",
+    "@googlemaps/js-api-loader": "^2.1.3",
+    "@mapconductor/js-for-here": "^0.6.0",
+    "@mapconductor/js-for-leaflet": "^0.6.0",
+    "leaflet": "^1.9.4",
+    "@mapconductor/js-for-longdo": "^0.6.0",
+    "@mapconductor/js-for-mapbox": "^0.6.0",
+    "mapbox-gl": "^3.34.2",
+    "@mapconductor/js-for-mapkit": "^0.6.0",
+    "@mapconductor/js-for-maptiler": "^0.6.0",
+    "@mapconductor/js-for-openlayers": "^0.6.0",
+    "ol": "^10.11.0",
+    "@mapconductor/js-for-tomtom": "^0.6.0",
+    "@tomtom-org/maps-sdk": "^1.0.0"
   },
   "peerDependenciesMeta": {
     "@mapconductor/js-for-maplibre": {
@@ -81,6 +142,72 @@
       "optional": true
     },
     "@mapconductor/js-vectorstyle": {
+      "optional": true
+    },
+    "@arcgis/core": {
+      "optional": true
+    },
+    "@mapconductor/js-for-arcgis": {
+      "optional": true
+    },
+    "@mapconductor/js-for-azuremaps": {
+      "optional": true
+    },
+    "azure-maps-control": {
+      "optional": true
+    },
+    "@mapconductor/js-for-cesium": {
+      "optional": true
+    },
+    "cesium": {
+      "optional": true
+    },
+    "@mapconductor/js-for-deckgl": {
+      "optional": true
+    },
+    "@deck.gl/core": {
+      "optional": true
+    },
+    "@mapconductor/js-for-googlemaps": {
+      "optional": true
+    },
+    "@googlemaps/js-api-loader": {
+      "optional": true
+    },
+    "@mapconductor/js-for-here": {
+      "optional": true
+    },
+    "@mapconductor/js-for-leaflet": {
+      "optional": true
+    },
+    "leaflet": {
+      "optional": true
+    },
+    "@mapconductor/js-for-longdo": {
+      "optional": true
+    },
+    "@mapconductor/js-for-mapbox": {
+      "optional": true
+    },
+    "mapbox-gl": {
+      "optional": true
+    },
+    "@mapconductor/js-for-mapkit": {
+      "optional": true
+    },
+    "@mapconductor/js-for-maptiler": {
+      "optional": true
+    },
+    "@mapconductor/js-for-openlayers": {
+      "optional": true
+    },
+    "ol": {
+      "optional": true
+    },
+    "@mapconductor/js-for-tomtom": {
+      "optional": true
+    },
+    "@tomtom-org/maps-sdk": {
       "optional": true
     }
   }
