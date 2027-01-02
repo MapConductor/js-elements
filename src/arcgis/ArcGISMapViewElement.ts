@@ -1,4 +1,3 @@
-import Attribution from '@arcgis/core/widgets/Attribution';
 import Zoom from '@arcgis/core/widgets/Zoom';
 import {
   RasterTilePreferenceKey,
@@ -18,6 +17,7 @@ import {
   type ArcGISMapViewStateInterface,
 } from '@mapconductor/js-for-arcgis';
 import { MapViewElement, type MapViewHostController, type MapViewParams } from '@mapconductor/js-elements';
+import { mountAttribution } from './attribution';
 import './design';
 
 /** What `<ArcGISMapView>` sends: react-for-arcgis's props, minus callbacks and state. */
@@ -55,8 +55,9 @@ function ensureRootStyle(): void {
 }
 /*
   2D shows tilt by tilting the map's container with CSS, so the Esri UI inside view.ui
-  (zoom, attribution) would be squashed with it and pushed off screen by the 200% size.
-  The same widgets are mounted again outside the transform; hide the default ones.
+  would be squashed with it and pushed off screen by the 200% size. The zoom widget is
+  mounted again outside the transform; hide the default one. (The view's attribution is
+  not in view.ui since @arcgis/core 5.x: see mountAttribution.)
 */
 .mapconductor-arcgis-2d-plane .esri-ui {
   display: none;
@@ -158,11 +159,11 @@ export class ArcGISMapViewElement extends MapViewElement<ArcGISMapViewStateInter
     const zoomNode = this.frameNode(frame, 'position:absolute;top:15px;left:15px;z-index:2');
     const attributionNode = this.frameNode(frame, 'position:absolute;left:0;right:0;bottom:0;z-index:2');
     const zoom = new Zoom({ view, container: zoomNode });
-    const attribution = new Attribution({ view, container: attributionNode });
+    const unmountAttribution = mountAttribution(view, attributionNode);
     return () => {
       controller.onVisualTiltChanged = null;
       zoom.destroy();
-      attribution.destroy();
+      unmountAttribution();
     };
   }
 
