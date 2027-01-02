@@ -2,6 +2,7 @@ import { watch } from '@arcgis/core/core/reactiveUtils';
 import type MapView from '@arcgis/core/views/MapView';
 
 const BLOCK = 'esri-attribution';
+const CONTAINER_CLASSES = ['esri-widget', 'esri-view-attribution', BLOCK];
 
 /**
  * The view's own attribution, drawn into `container` instead of inside the view.
@@ -17,7 +18,7 @@ export function mountAttribution(view: MapView, container: HTMLElement): () => v
   view.attributionVisible = false;
 
   container.setAttribute('dir', 'ltr');
-  container.classList.add('esri-widget', 'esri-view-attribution', BLOCK);
+  container.classList.add(...CONTAINER_CLASSES);
   const sources = document.createElement('div');
   sources.className = `${BLOCK}__sources`;
   sources.tabIndex = 0;
@@ -48,6 +49,8 @@ export function mountAttribution(view: MapView, container: HTMLElement): () => v
     handle.remove();
     sources.removeEventListener('click', toggle);
     container.replaceChildren();
+    container.classList.remove(...CONTAINER_CLASSES);
+    container.removeAttribute('dir');
     if (!view.destroyed) view.attributionVisible = true;
   };
 }
